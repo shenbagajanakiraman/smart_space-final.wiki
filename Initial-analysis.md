@@ -1,12 +1,12 @@
 # KAFKA 
-* user-service
+* user profile-service
 * warehouse-service
-* user-profile-service
+* Booking-service
 
 
 ## user-service
 
-### Registration
+### user profile
 
 * name
 * mobileNumber
@@ -27,7 +27,7 @@
 * totalCost
 * totalSquareFeet
 
-## user-profile-service
+## Booking-service
 * name
 * mailId
 * listed Storage unit
